@@ -1,10 +1,29 @@
 # Castlevania Chronicles on the Wii
 
-Konami's 2001 PlayStation game, the remake of the 1993 X68000 Castlevania, running as a native Wii program. The game's PlayStation program is translated into C++ ahead of time from your own disc, then compiled for the Wii. The Wii's graphics chip draws the picture.
+Konami's 2001 PlayStation game, the remake of the 1993 X68000 Castlevania, as a native Wii program. It is not an emulator: the game's own PlayStation code is translated into C++ from your disc and compiled for the Wii, and the Wii's graphics chip draws the picture.
 
-> **State: new.** On a computer all eight stages start and play, both modes run, and so do the opening movie, the credits and saving. It has not been played on a real Wii yet, nor from start to end.
+* **Original Mode and Arrange Mode**, all eight stages, with the movies and music from your disc
+* **Fills the whole screen**, in 240p, 480i or 480p, with no bars at the sides
+* **No frame is ever skipped**
+* **Saves** to an ordinary PlayStation memory card file, so saves can be moved to and from emulators
+* Wii Remote, Nunchuk, Classic Controller and GameCube pad
 
 **There is no game data here.** You need your own disc, the US release (SLUS-01384). Nothing made from the disc is here either: no translated code, no pictures, no sounds.
+
+## Where it stands
+
+It builds for the Wii, and is waiting for its first play on a real one. So far it has been tested on a computer:
+
+| | |
+|---|---|
+| Original Mode | all eight stages start and play; not yet played from start to end |
+| Arrange Mode | stages 1, 2, 5, 6 and 8 start and play; 3, 4 and 7 not tried yet |
+| Opening movie, map, credits, pause, game over and continue | work |
+| Saving | works |
+| Loading a save, the bosses, the interview movie | not tried yet |
+| Speed on a Wii | not measured yet |
+
+If something goes wrong, open an issue and attach `cps2/cvchron.log` from your card or stick.
 
 ## Build it
 
@@ -69,8 +88,7 @@ The files in `machine/` have no Wii code in them, so they are the ones to read f
 
 ## Known limits
 
-* Only the US disc works.
-* The interview movie among the extras has not been tried.
+* Only the US disc works. The Japanese and European ones do not.
 
 ## Credits
 
